@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SBI - Bank Statements</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">SBI</div>
+    <nav class="nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="statements.html" class="active">Statements</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Account Statements</h2>
+      <p class="muted">Showing last 10 transactions</p>
+      <table class="statements">
+        <thead>
+          <tr>
+            <th>Date</th><th>Description</th><th>Debit (₹)</th><th>Credit (₹)</th><th>Balance (₹)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>2025-09-20</td><td>ATM Withdrawal</td><td>2,000.00</td><td></td><td>73,480.00</td></tr>
+          <tr><td>2025-09-18</td><td>Salary Credit</td><td></td><td>50,000.00</td><td>75,480.00</td></tr>
+          <tr><td>2025-09-15</td><td>Online Transfer</td><td>1,500.00</td><td></td><td>25,480.00</td></tr>
+          <tr><td>2025-09-10</td><td>Grocery Store</td><td>1,200.00</td><td></td><td>26,980.00</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">© State Bank of India - Demo UI</footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>

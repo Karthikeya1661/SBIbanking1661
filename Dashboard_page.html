@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SBI - Dashboard</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">SBI</div>
+    <nav class="nav">
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="statements.html">Statements</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Welcome, Customer</h2>
+      <div class="summary">
+        <div>
+          <h3>Account Number</h3>
+          <p id="accNum">XXXX-XXXX-1234</p>
+        </div>
+        <div>
+          <h3>Available Balance</h3>
+          <p id="balance">₹ 75,480.00</p>
+        </div>
+        <div>
+          <h3>Last Login</h3>
+          <p id="lastLogin">2025-09-20 09:15 IST</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card actions">
+      <h3>Quick Actions</h3>
+      <div class="grid">
+        <button class="btn">Fund Transfer</button>
+        <button class="btn">Deposit/Pay</button>
+        <a href="statements.html" class="btn link">View Statements</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© State Bank of India - Demo UI</footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
